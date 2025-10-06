@@ -144,6 +144,15 @@ ENV/
 env.bak/
 venv.bak/
 
+# Python virtual env
+venv/
+ENV/
+env/
+.venv/
+bin/
+pyvenv.cfg
+
+
 # Spyder project settings
 .spyderproject
 .spyproject
